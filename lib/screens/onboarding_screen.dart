@@ -159,7 +159,6 @@ class _OnboardingPageWidget extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               const SizedBox(height: 60),
-              // Emoji illustration
               Container(
                 width: 160,
                 height: 160,

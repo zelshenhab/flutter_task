@@ -41,7 +41,6 @@ class _PaywallScreenState extends State<PaywallScreen>
   Future<void> _handlePurchase() async {
     setState(() => _isLoading = true);
 
-    // Simulate purchase delay
     await Future.delayed(const Duration(milliseconds: 1500));
 
     await SubscriptionService.purchaseSubscription(_selectedPlan);
